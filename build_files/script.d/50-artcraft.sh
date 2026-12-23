@@ -28,3 +28,4 @@ dnf5 install -y \
 
 # Remove the repo file so it doesn't stay enabled on the final image
 rm -f /etc/yum.repos.d/artcraft.repo
+
