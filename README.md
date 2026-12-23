@@ -1,6 +1,10 @@
 # Kitsune DX with Nvidia drivers
 
 This repository is a customized version of Bazzite DX (Nvidia), tweaked for my preferences.
+Other enhancements:
+
+* Kde Discover (for kde themes and other plugins)
+* Artcraft programs (Main apps plus some community)
 
 ## Community
 
